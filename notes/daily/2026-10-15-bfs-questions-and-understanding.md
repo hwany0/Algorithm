@@ -243,3 +243,54 @@ BFS에서는 큐의 동작을 정확히 이해하는 것이 핵심이다.
 - 들어간 순서대로 나온다
 - 가까운 정점부터 처리된다
 - 최단거리 문제에서 유리하다
+
+## 10. 오늘 푼 문제: LeetCode 100. Same Tree
+
+### 문제 요약
+두 이진 트리 `p`와 `q`가 같은 구조와 값을 가지는지 확인하는 문제다.
+
+- 둘 다 null이면 같음
+- 한쪽만 null이면 다름
+- 값이 다르면 다름
+- 왼쪽과 오른쪽 서브트리를 각각 비교
+
+### 핵심 아이디어
+이 문제는 트리의 구조를 재귀적으로 비교하는 문제다.
+
+즉, 현재 노드가 같아야 하고,
+그 다음 왼쪽 서브트리와 오른쪽 서브트리도 각각 같아야 한다.
+
+그래서 DFS가 가장 자연스럽다.
+
+### Java 코드
+```java
+class Solution {
+    public boolean isSameTree(TreeNode p, TreeNode q) {
+        if (p == null && q == null) return true;
+        if (p == null || q == null) return false;
+        if (p.val != q.val) return false;
+
+        return isSameTree(p.left, q.left) && isSameTree(p.right, q.right);
+    }
+}
+```
+
+### 왜 DFS인가?
+- 트리 문제는 보통 재귀적으로 자식 노드를 내려가며 비교하는 방식이 맞다.
+- BFS도 가능하지만, 현재 문제는 "구조 자체를 비교"하는 느낌이 더 DFS에 적합하다.
+- 각 노드를 한 번씩 내려가며 비교하는 형태라서 구현이 단순하다.
+
+### 복잡도
+- 시간 복잡도: O(n)
+- 공간 복잡도: O(h)
+  - h는 트리 높이
+
+### 오늘의 포인트
+이 문제는 null 처리와 재귀 경계 조건이 핵심이다.
+
+- 둘 다 null이면 true
+- 한쪽만 null이면 false
+- 값이 다르면 false
+- 그 외에는 왼쪽/오른쪽 재귀 비교
+
+이 패턴을 익히면 트리 비교 문제를 훨씬 쉽게 풀 수 있다.
