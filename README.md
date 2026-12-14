@@ -68,5 +68,5 @@
 
 ## 최근 학습
 
-- 아직 작성 전입니다.
+- 2026-12-14: 프로그래머스 위장(의상) 풀이. [노트](notes/daily/2026-12-14-programmers-clothes-hash-combination.md)
 - 문제를 풀고 기록하면서 하나씩 채워갑니다.
