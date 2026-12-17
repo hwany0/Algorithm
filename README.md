@@ -68,5 +68,7 @@
 
 ## 최근 학습
 
+- 2026-12-17: 이분탐색 개념 정리(값 찾기, 답을 이분탐색). [노트](notes/daily/2026-12-17-binary-search-concept-parametric.md)
+- 2026-12-15: 프로그래머스 게임 맵 최단거리(BFS) 풀이. [노트](notes/daily/2026-12-15-programmers-game-map-bfs.md)
 - 2026-12-14: 프로그래머스 위장(의상) 풀이. [노트](notes/daily/2026-12-14-programmers-clothes-hash-combination.md)
 - 문제를 풀고 기록하면서 하나씩 채워갑니다.
